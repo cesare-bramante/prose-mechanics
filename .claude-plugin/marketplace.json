@@ -1,0 +1,14 @@
+{
+  "name": "prose-mechanics",
+  "owner": {
+    "name": "Cesare Bramante"
+  },
+  "plugins": [
+    {
+      "name": "prose-mechanics",
+      "source": "./",
+      "description": "AI-pattern removal plus punctuation, conjunctions, prepositions, homophones and typography for IT, EN, ES, FR and RO, checked against official norms.",
+      "version": "1.7.0"
+    }
+  ]
+}
