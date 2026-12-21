@@ -1,7 +1,7 @@
 # Romanian (ro-RO)
 
 ## Letters
-- ș and ț are written with a comma below (virguliță), which is different from the cedilla once used [RO1]. Unicode: ș ț Ș Ț = U+0219 U+021B U+0218 U+021A; the cedilla forms ş ţ (U+015F, U+0163) are wrong.
+- ș and ț are written with a comma below (virguliță), which is different from the cedilla once used [RO1]. Right: ș ț Ș Ț. Wrong: the cedilla forms ş ţ Ş Ţ, which look similar but are different characters.
 - â inside a word, î at the start and end of a word and in prefixed derivatives of words starting with î- (înger, coborî, neînțeles, reîncălzi). î inside a word (rîu, cînd) is the pre-1993 spelling: write râu, când [RO1] [RO2].
 - sunt, suntem, sunteți (not sînt) [RO2].
 

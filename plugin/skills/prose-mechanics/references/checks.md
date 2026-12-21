@@ -1,8 +1,8 @@
 # Checks (step 4)
 
-The same checks as `tools/check_mechanics.py` in the GitHub repository, written to be applied by reading. Go through the text once per table that applies. Severity: **fix** = error against the cited norm, correct it; **review** = read in context, keep it if it is right there. Tags point to `SOURCES.md`.
+The same checks as the optional regex checker in the GitHub repository, written to be applied by reading. Go through the text once per table that applies. Severity: **fix** = error against the cited norm, correct it; **review** = read in context, keep it if it is right there. Tags point to `SOURCES.md`.
 
-Before checking, set aside what must not be touched: URLs, emails, inline code, placeholders (`{name}`, `${x}`, `%s`, `%1$d`, `$1`), HTML tags. A hit inside a quotation or an example of the form itself is a mention: keep it.
+Before checking, set aside what must not be touched: URLs, emails, inline code, placeholders (in braces, printf-style specifiers, dollar-sign variables), HTML tags. A hit inside a quotation or an example of the form itself is a mention: keep it.
 
 ## All languages
 

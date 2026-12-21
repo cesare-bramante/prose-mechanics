@@ -9,11 +9,11 @@ Every rule in `skills/prose-mechanics/references/` cites one or more of the IDs 
 | IT2 | Accademia della Crusca, *Guida all'uso di accenti e apostrofi nell'italiano* (M. Marzullo, 2003) — https://accademiadellacrusca.it/it/consulenza/guida-alluso-di-accenti-e-apostrofi-nellitaliano/100 | monosyllable accents, sé, po', ché, homophones |
 | IT3 | Accademia della Crusca, *Vademecum sull'accento* — https://accademiadellacrusca.it/it/consulenza/vademecum-sullaccento-quando-indicarlo-e-dove-pronunciarlo/34 | required accents, list of accented monosyllables, sé stesso recommendation |
 | IT4 | Accademia della Crusca, *Accentazione del pronome sé stesso* (2007) — https://accademiadellacrusca.it/it/consulenza/accentazione-del-pronome-se-stesso/166 | sé stesso / se stesso usage |
-| IT5 | Accademia della Crusca, *Incontro di congiunzioni: ma però* — https://accademiadellacrusca.it/it/consulenza/incontro-di-congiunzioni-ma-per%C3%B2/88 | ma però / ma bensì not errors; però tuttavia, bensì invece not acceptable |
+| IT5 | Accademia della Crusca, *Incontro di congiunzioni: ma però* — https://accademiadellacrusca.it/it/consulenza/incontro-di-congiunzioni-ma-però/88 | ma però / ma bensì not errors; però tuttavia, bensì invece not acceptable |
 | IT6 | Accademia della Crusca, *Sulla d eufonica* (2002) — https://accademiadellacrusca.it/it/consulenza/sulla-d-eufonica/15 | ed / ad only before the same vowel |
 | IT7 | Accademia della Crusca, *Uso della virgola prima della congiunzione e* (M. Bongi, 2005) — https://accademiadellacrusca.it/it/consulenza/uso-della-virgola-prima-della-congiunzione-e/148 | comma before e mostly stylistic |
 | IT8 | Accademia della Crusca, *Uso del digramma lettera+apice in sostituzione della lettera accentata* (V. Gheno, 2003) — https://accademiadellacrusca.it/it/consulenza/uso-del-digramma-letteraapice-in-sostituzione-della-lettera-accentata/89 | È, not E' |
-| IT9 | Accademia della Crusca, *L'esatta grafia di qual è* — https://accademiadellacrusca.it/it/consulenza/lesatta-grafia-di-qual-%C3%A8/6 | qual è |
+| IT9 | Accademia della Crusca, *L'esatta grafia di qual è* — https://accademiadellacrusca.it/it/consulenza/lesatta-grafia-di-qual-è/6 | qual è |
 | IT10 | Accademia della Crusca, *L'articolo indeterminativo* — https://accademiadellacrusca.it/it/consulenza/larticolo-indeterminativo/82 | un / un' |
 | IT11 | Accademia della Crusca, *I due punti: alcuni particolari usi* — https://accademiadellacrusca.it/it/consulenza/i-due-punti-alcuni-particolari-usi/246 | lowercase after a colon |
 | IT12 | Treccani, *La grammatica italiana* (2012), "Puntini di sospensione" — https://www.treccani.it/enciclopedia/puntini-di-sospensione_(La-grammatica-italiana)/ | always three dots, spacing |
@@ -38,26 +38,26 @@ Every rule in `skills/prose-mechanics/references/` cites one or more of the IDs 
 | ES1 | RAE, *Diccionario panhispánico de dudas*, "y" — https://www.rae.es/dpd/y | y → e, exceptions |
 | ES2 | RAE, *Español al día*, "Cambio de la o disyuntiva en u" — https://www.rae.es/espanol-al-dia/cambio-de-la-o-disyuntiva-en-u-0 | o → u, including before 8 |
 | ES3 | RAE, DPD, "al" — https://www.rae.es/dpd/al | no contraction with proper names and titles |
-| ES4 | RAE, *Libro de estilo de la Justicia*, 11.4.2 — https://www.rae.es/libro-estilo-justicia/uso-de-las-may%C3%BAsculas/la-may%C3%BAscula-en-los-nombres-propios-y-las-expresiones-denominativas/el-art%C3%ADculo-en-los-nombres-propios | de El País, a El Salvador |
+| ES4 | RAE, *Libro de estilo de la Justicia*, 11.4.2 — https://www.rae.es/libro-estilo-justicia/uso-de-las-mayúsculas/la-mayúscula-en-los-nombres-propios-y-las-expresiones-denominativas/el-artículo-en-los-nombres-propios | de El País, a El Salvador |
 | ES5 | RAE, *Consultas lingüísticas*, "¿La palabra solo lleva o no lleva tilde?" — https://www.rae.es/leia/consultas/la-palabra-solo-lleva-o-no-lleva-tilde | solo without accent; optional only with ambiguity |
 | ES6 | RAE, *Nota informativa sobre la tilde en solo* (9 March 2023) — https://www.rae.es/noticia/nota-informativa-sobre-la-tilde-en-solo | 2023 wording "a juicio del que escribe" |
 | ES7 | RAE, DPD, "comillas" — https://www.rae.es/dpd/comillas | « » first, then " ", then ' ' |
-| ES8 | RAE, *Ortografía* 3.4.8.3 — https://www.rae.es/ortograf%C3%ADa/concurrencia-con-otros-signos-5 | full stop, comma etc. after closing quotes |
-| ES9 | RAE, DPD, "signos de interrogación y exclamación" — https://www.rae.es/dpd/signos%20de%20interrogaci%C3%B3n%20y%20exclamaci%C3%B3n | ¿ ¡ required |
+| ES8 | RAE, *Ortografía* 3.4.8.3 — https://www.rae.es/ortografía/concurrencia-con-otros-signos-5 | full stop, comma etc. after closing quotes |
+| ES9 | RAE, DPD, "signos de interrogación y exclamación" — https://www.rae.es/dpd/ (entry: signos de interrogación y exclamación) | ¿ ¡ required |
 | ES10 | RAE, DPD, "raya" — https://www.rae.es/dpd/raya | raya attached to the aside |
 | ES11 | RAE, *Duda lingüística*, "¿Es correcto el uso del punto para separar los bloques de tres cifras?" — https://www.rae.es/duda-linguistica/es-correcto-el-uso-del-punto-para-separar-los-bloques-de-tres-cifras-de-un-numero | space only, none in 4 digits |
-| ES12 | RAE, *Ortografía* 2.2.1.2 — https://www.rae.es/ortograf%C3%ADa/los-n%C3%BAmeros-decimales-y-el-separador-decimal | both decimal separators valid; point recommended |
+| ES12 | RAE, *Ortografía* 2.2.1.2 — https://www.rae.es/ortografía/los-números-decimales-y-el-separador-decimal | both decimal separators valid; point recommended |
 | ES13 | RAE, DPD, "coma" — https://www.rae.es/dpd/coma | comma before pero, mas, aunque, sino |
-| ES14 | RAE, *Libro de estilo de la Justicia*, 10.2.1.3.2 and 10.3.1.2.2 — https://www.rae.es/libro-estilo-justicia/signos-de-puntuaci%C3%B3n/la-coma/principales-usos-de-la-coma/en-estructuras-coordinadas/coordinaci%C3%B3n-adversativa | pero/sino commas, semicolon with long clauses, no comma after pero |
+| ES14 | RAE, *Libro de estilo de la Justicia*, 10.2.1.3.2 and 10.3.1.2.2 — https://www.rae.es/libro-estilo-justicia/signos-de-puntuación/la-coma/principales-usos-de-la-coma/en-estructuras-coordinadas/coordinación-adversativa | pero/sino commas, semicolon with long clauses, no comma after pero |
 | ES16 | RAE, *Diccionario de la lengua española*, "e" — https://dle.rae.es/e | no e before hie-, y- or at the start of a question |
-| ES17 | RAE, DPD, "apóstrofo" — https://www.rae.es/dpd/ap%C3%B3strofo | apostrophe hardly used; never the acute accent |
-| ES18 | RAE, *El buen uso del español*, "Los números arábigos" — https://www.rae.es/buen-uso-espa%C3%B1ol/los-n%C3%BAmeros-ar%C3%A1bigos | apostrophe as decimal separator incorrect |
+| ES17 | RAE, DPD, "apóstrofo" — https://www.rae.es/dpd/apóstrofo | apostrophe hardly used; never the acute accent |
+| ES18 | RAE, *El buen uso del español*, "Los números arábigos" — https://www.rae.es/buen-uso-español/los-números-arábigos | apostrophe as decimal separator incorrect |
 | ES19 | RAE, DPD, "el" §2.1 — https://www.rae.es/dpd/el | el before feminine stressed /a/ |
 | ES20 | RAE, *Consultas*, "El agua, esta agua, mucha agua" — https://rae.es/consultas/el-agua-esta-agua-mucha-agua | rule only when adjacent; other determiners feminine |
-| ES21 | RAE, *Gramática básica* 9.2.1 — https://www.rae.es/gram%C3%A1tica-b%C3%A1sica/el-art%C3%ADculo/particularidades/las-formas-del-art%C3%ADculo-femenino | el / un forms; not with an interposed adjective |
-| ES22 | RAE, *Ortografía* 3.4.1.1, "La acentuación gráfica de las palabras monosílabas" — https://www.rae.es/ortograf%C3%ADa/la-acentuaci%C3%B3n-gr%C3%A1fica-de-las-palabras-monos%C3%ADlabas | fue, dio, vio, guion without tilde |
+| ES21 | RAE, *Gramática básica* 9.2.1 — https://www.rae.es/gramática-básica/el-artículo/particularidades/las-formas-del-artículo-femenino | el / un forms; not with an interposed adjective |
+| ES22 | RAE, *Ortografía* 3.4.1.1, "La acentuación gráfica de las palabras monosílabas" — https://www.rae.es/ortografía/la-acentuación-gráfica-de-las-palabras-monosílabas | fue, dio, vio, guion without tilde |
 | ES23 | RAE, DPD, "tilde" §1.1 — https://www.rae.es/dpd/tilde | monosyllables, guion, hui, fie |
-| ES24 | RAE, *Ortografía básica*, Presentación — https://www.rae.es/ortograf%C3%ADa-b%C3%A1sica/ayuda/presentacion-ob | no tilde on o between figures |
+| ES24 | RAE, *Ortografía básica*, Presentación — https://www.rae.es/ortografía-básica/ayuda/presentacion-ob | no tilde on o between figures |
 
 ## French
 | ID | Source | Supports |
@@ -85,10 +85,10 @@ Note: the Imprimerie nationale *Lexique des règles typographiques*, the usual f
 | RO1 | Institutul de Lingvistică, DOOM3 online, *Studiu introductiv*, 1. Semnele grafice — https://doom.lingv.ro/studiu_introductiv/semne_grafice | â/î, ș/ț with comma, cratimă, spacing |
 | RO2 | Academia Română, *Hotărârea din 17 februarie 1993 privind revenirea la „â” și „sunt”*, printed in ÎOOP (1995) — https://archive.org/download/ACADEMIAROMANAIndreptarOrtograficOrtoepicSiDePunctuatieSearchableBW400dpi/ACADEMIA-ROMANA-Indreptar-Ortografic-Ortoepic-Si-de-Punctuatie-Searchable-B-W-400dpi.pdf | â, sunt |
 | RO3 | Academia Română, *Îndreptar ortografic, ortoepic și de punctuație*, ed. V, "Virgula" §214–246 (dexonline) — https://dexonline.ro/article/05._Virgula | all comma rules |
-| RO4 | Same, "Semnele citării (ghilimelele)" §268–274 — https://dexonline.ro/article/08._Semnele_cit%C4%83rii_%28ghilimelele%29 | „ ”, « », position of punctuation |
-| RO5 | Same, "Linia de dialog și de pauză" §277 — https://dexonline.ro/article/09._Linia_de_dialog_%C8%99i_de_pauz%C4%83 | dash for asides |
-| RO6 | DOOM3, 6.2 "Adverbe și locuțiuni" (dexonline) — https://dexonline.ro/article/6._C%C3%A2teva_norme_morfologice | decât only in negative constructions |
-| RO8 | dexonline, press monitoring report 2021–2022 — https://wiki.dexonline.ro/wiki/Articol/Monitorizarea_presei/Rezultate_din_perioada_iunie_2021_%E2%80%93_iunie_2022 | missing comma before dar, iar, ci as a common error |
+| RO4 | Same, "Semnele citării (ghilimelele)" §268–274 — https://dexonline.ro/article/08._Semnele_citării_(ghilimelele) | „ ”, « », position of punctuation |
+| RO5 | Same, "Linia de dialog și de pauză" §277 — https://dexonline.ro/article/09._Linia_de_dialog_și_de_pauză | dash for asides |
+| RO6 | DOOM3, 6.2 "Adverbe și locuțiuni" (dexonline) — https://dexonline.ro/article/6._Câteva_norme_morfologice | decât only in negative constructions |
+| RO8 | dexonline, press monitoring report 2021–2022 — https://wiki.dexonline.ro/wiki/Articol/Monitorizarea_presei/Rezultate_din_perioada_iunie_2021_–_iunie_2022 | missing comma before dar, iar, ci as a common error |
 
 Note: ÎOOP ed. VI (2024) is the current edition but is not freely online; RO3–RO5 cite ed. V, whose punctuation rules ed. VI builds on.
 
@@ -99,7 +99,7 @@ Note: ÎOOP ed. VI (2024) is the current edition but is not freely online; RO3�
 | EN2 | *Chicago Manual of Style*, Q&A on comma splices — https://www.chicagomanualofstyle.org/qanda/data/faq/topics/Commas/faq0094.html | comma splice fixes |
 | EN3 | *Chicago Manual of Style*, 17th ed., ch. 6 contents (6.19, 6.22, 6.23, 6.27) — https://www.chicagomanualofstyle.org/book/ed17/part2/ch06/toc.html | serial comma, independent clauses, that/which |
 | EN4 | Merriam-Webster, "Comma splices" — https://www.merriam-webster.com/grammar/maybe-you-like-comma-splices-maybe-you-dont | comma splice formal vs informal |
-| EN5 | European Parliament DG EXPO, *Style Guide for writing in English* (2023), based on the EU Interinstitutional Style Guide — https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/docs/25858c00-4c67-423b-9bc7-5845dab39df0-CN/Annex%20VIII_PolDep%20style%20guide_V1.pdf | no serial comma by default in EU English |
+| EN5 | European Parliament DG EXPO, *Style Guide for writing in English* (2023), based on the EU Interinstitutional Style Guide — EU Funding and Tenders portal, tender 25858c00-4c67-423b-9bc7-5845dab39df0, Annex VIII (PolDep style guide, PDF) | no serial comma by default in EU English |
 | EN6 | *Chicago Manual of Style* Q&A citing CMOS 5.78 — https://www.chicagomanualofstyle.org/qanda/data/faq/topics/Usage/faq0068.html | a / an by sound |
 | EN7 | *Chicago Manual of Style* Q&A citing CMOS 10.10 — https://www.chicagomanualofstyle.org/qanda/data/faq/topics/Usage.html?page=25 | a / an before abbreviations as read aloud |
 | EN8 | Merriam-Webster, "an" usage guide — https://www.merriam-webster.com/dictionary/an | a / an before consonant and vowel sounds |
@@ -110,7 +110,7 @@ Note: ÎOOP ed. VI (2024) is the current edition but is not freely online; RO3�
 | LOC1 | Unicode CLDR, as shipped in Babel 2.18.0 (values computed, not copied) — https://cldr.unicode.org | app-formatted numbers, percent, time, date per locale |
 | AI1 | Wikipedia, *Wikipedia:Signs of AI writing*, revision of 14 December 2026, 21:03 UTC — https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing | content and language patterns, AI vocabulary, caveats, interlanguage list |
 | AI2 | Wikipedia, *Wikipedia:Signs of AI writing/Style* — https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing/Style | title case, boldface, inline-header lists, emoji, tables, curly quotes caveat |
-| AI3 | Wikipédia (fr), *Aide:Identifier l'usage d'une IA générative* — https://fr.wikipedia.org/wiki/Aide:Identifier_l%27usage_d%27une_IA_g%C3%A9n%C3%A9rative | French signs: em dashes, question headings, "Conclusion", one-sentence paragraphs, promotional tone |
+| AI3 | Wikipédia (fr), *Aide:Identifier l'usage d'une IA générative* — https://fr.wikipedia.org/wiki/Aide:Identifier_l'usage_d'une_IA_générative | French signs: em dashes, question headings, "Conclusion", one-sentence paragraphs, promotional tone |
 
 ## Editing skills (adapted with credit)
 | ID | Source | Supports |

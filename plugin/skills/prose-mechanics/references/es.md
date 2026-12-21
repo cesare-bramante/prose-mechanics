@@ -40,4 +40,4 @@
 ## Numbers
 - In running text, groups of three digits are separated only by a space, never by a point or comma; four-digit numbers normally take no space: 4514 páginas, 10 000 personas [ES11].
 - Both comma and point are valid decimal separators; the RAE recommends the point for unification, and usage depends on the country [ES12].
-- Numbers formatted by the app follow the locale: es-ES gives 12.345,5 and 10 %; es-MX gives 12,345.5 and 10% [LOC1]. This differs from the RAE rule for running text: do not rewrite app-formatted values.
+- Numbers formatted by the app follow the locale: es-ES gives 12.345,5 with a space before the percent sign; es-MX gives 12,345.5 with no space [LOC1]. This differs from the RAE rule for running text: do not rewrite app-formatted values.

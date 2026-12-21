@@ -27,13 +27,13 @@ Rule tags like `[IT6]` point to `SOURCES.md` in this folder. Untagged rules are 
 1. Read the whole text. Note language and variant (it-IT, en-US / en-GB / EU, es-ES / es-MX, fr-FR / fr-CA, ro-RO), channel, reader and the voice traits to keep.
 2. Pass A: mark patterns strongest first, then rewrite each point naturally instead of patching phrases [HZ].
 3. Pass B: apply the language file and the common rules below.
-4. Apply `references/checks.md`: the common table, the table for the language, and the AI section (not in use 2). Short copy = store, UI, social, email. Fix every `fix`; read every `review` in context. A finding inside a quotation or an example of the form itself is a mention: keep it. If the user has `tools/check_mechanics.py` from the GitHub repository and code can run, run it as well (`--lang <code> [--variant fr-CA] [--short] [--no-ai]`) and say so.
+4. Apply `references/checks.md`: the common table, the table for the language, and the AI section (not in use 2). Short copy = store, UI, social, email. Fix every `fix`; read every `review` in context. A finding inside a quotation or an example of the form itself is a mention: keep it. If the user also has the optional regex checker from the GitHub repository, its results can be used as a cross-check.
 5. Manual pass: the homophones in the language file, comma splices, synonym cycling, the portability test.
 6. Check against the guardrails (nothing added or lost), then run the checks again on the changed lines.
 7. Deliver per the use table, plus a to-verify list if needed and one closing line per language: `it: 0 fix · 2 review kept · AI words 3.1/1000`. For text inside a chat reply, apply the rules without the report.
 
 ## Never change
-Placeholders (`{name}`, `{0}`, `%s`, `%d`, `$1`, `${x}`), ICU syntax, HTML or Markdown tags, URLs, emails, code, product names and trademarks, intentional emoji, English terms kept on purpose, and values formatted at run time by the app's locale (CLDR) [LOC1].
+Placeholders (in braces such as `{name}` and `{0}`, printf-style specifiers, numbered or braced dollar-sign variables), ICU syntax, HTML or Markdown tags, URLs, emails, code, product names and trademarks, intentional emoji, English terms kept on purpose, and values formatted at run time by the app's locale (CLDR) [LOC1].
 
 ## Common rules (all languages)
 - No comma between subject and verb or verb and direct object [IT1 ES13 FR9 RO3].

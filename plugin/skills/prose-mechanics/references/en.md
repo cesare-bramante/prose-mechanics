@@ -35,4 +35,4 @@ English has no language academy. The references are the EU Commission's English 
 should of / could of / would of → should have… · its / it's · your / you're · their / there / they're · then / than · to / too · affect / effect · lose / loose · whose / who's
 
 ## Numbers
-- App locale: en-US gives 12,345.5 · 10% · 6:30 PM; en-GB gives 12,345.5 · 10% · 18:30 [LOC1].
+- App locale: en-US and en-GB both give 12,345.5 and a percent sign with no space before it; times are 6:30 PM in en-US and 18:30 in en-GB [LOC1].

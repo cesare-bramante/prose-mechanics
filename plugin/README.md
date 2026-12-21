@@ -9,14 +9,6 @@ A skill for the last pass on text in Italian, English, Spanish, French and Roman
 
 Four uses: fix everything; punctuation and grammar only; analysis only; a ready-to-paste preferences line so the main rules also apply in ordinary chat replies.
 
-## Install
-
-Claude Code:
-
-```
-/plugin install prose-mechanics --marketplace cesare-bramante/prose-mechanics
-```
-
 ## Try it
 
 - "Correggi questa scheda store prima della pubblicazione"
@@ -26,7 +18,7 @@ Claude Code:
 
 ## What it runs and sends
 
-Nothing. The plugin contains only instructions and reference documents: no scripts, hooks, MCP servers or network calls. The checks are applied by Claude by reading, from a sourced checklist. An optional regex script with tests is in the GitHub repository, outside the plugin. See the [privacy policy](PRIVACY.md).
+Nothing. The plugin is plain text: instructions and reference documents that Claude reads. It runs nothing and sends nothing anywhere. The checks are applied by Claude from a sourced checklist. An optional regex checker with tests is kept in the GitHub repository, outside the plugin. See the [privacy policy](PRIVACY.md).
 
 ## License
 

@@ -2,7 +2,7 @@
 
 Last updated: 21 December 2026
 
-prose-mechanics is a Claude plugin made only of instructions and reference documents. It contains no scripts, hooks, MCP servers or network calls.
+prose-mechanics is a Claude plugin made only of text: instructions and reference documents that Claude reads. It runs nothing and connects to nothing.
 
 - **Data collected by the plugin**: none.
 - **Data stored by the plugin**: none.
@@ -11,4 +11,4 @@ prose-mechanics is a Claude plugin made only of instructions and reference docum
 
 Material you share while using the skill (for example the text you ask it to review) is processed by Claude within your conversation, under the terms and privacy policy of the Claude product you use. The plugin's author receives none of it.
 
-Contact: open an issue at https://github.com/cesare-bramante/prose-mechanics/issues
+Contact: the Issues page of the prose-mechanics repository on GitHub, under the account cesare-bramante.

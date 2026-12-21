@@ -3,13 +3,13 @@
 ## Spacing around punctuation
 | Sign | fr-FR | fr-CA (OQLF) |
 |---|---|---|
-| ; ! ? | thin no-break space before (U+202F) [FR3] | no space before, or a thin space if available [FR1] [FR2] |
-| : | no-break space before (U+00A0) [FR3] | no-break space before [FR1] [FR2] |
+| ; ! ? | thin no-break space before (narrow no-break space) [FR3] | no space before, or a thin space if available [FR1] [FR2] |
+| : | no-break space before (ordinary no-break space) [FR3] | no-break space before [FR1] [FR2] |
 | « | no-break space after [FR3] | no-break space after [FR1] |
 | » | no-break space before [FR3] | no-break space before [FR1] |
 | % | no-break space before [FR1] | no-break space before [FR1] |
-- Use U+00A0 instead of U+202F if the target font or platform does not render the thin space [FR1].
-- `checks.md` has an fr-CA column for spacing (OQLF); the optional script takes `--variant fr-CA`.
+- Use the ordinary no-break space instead of the narrow one if the target font or platform does not render the thin space [FR1].
+- `checks.md` has an fr-CA column for spacing (OQLF).
 
 ## Quotation marks
 - Guillemets « » are the French quotation marks [FR1] [FR3].

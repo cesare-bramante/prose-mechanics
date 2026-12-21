@@ -29,6 +29,6 @@ The rules were checked against public pages of these institutions and projects. 
 - **French:** Académie française; Office québécois de la langue française (Vitrine linguistique); Microsoft Typography.
 - **Romanian:** Academia Română and the Institute of Linguistics "Iorgu Iordan – Al. Rosetti" (DOOM3, *Îndreptar ortografic, ortoepic și de punctuație*); dexonline, which publishes these texts online.
 - **English:** European Commission, Directorate-General for Translation (English Style Guide); *The Chicago Manual of Style*; Merriam-Webster.
-- **Locale data:** Unicode CLDR (Unicode License v3) and the Babel library for Python (BSD 3-Clause), used to compute number and date formats.
+- **Locale data:** Unicode CLDR (Unicode License v3) and the Babel library (BSD 3-Clause), used to compute number and date formats.
 - **AI-writing patterns:** the editors of WikiProject AI Cleanup on English Wikipedia and the contributors to the French Wikipedia help page.
 - **Format:** Anthropic's Agent Skills and Claude Code plugin format. The skill was written with the help of Claude.

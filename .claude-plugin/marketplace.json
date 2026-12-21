@@ -10,7 +10,7 @@
       "name": "prose-mechanics",
       "source": "./plugin",
       "description": "AI-pattern removal plus punctuation, conjunctions, prepositions, homophones and typography for IT, EN, ES, FR and RO, checked against official norms.",
-      "version": "1.8.0"
+      "version": "1.8.1"
     }
   ]
 }
