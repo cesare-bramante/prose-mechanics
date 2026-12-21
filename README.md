@@ -38,7 +38,7 @@ Every use runs under the same guardrails: never invent a fact, never change tens
 
 ## Sources
 
-Every rule cites an ID listed in [SOURCES.md](skills/prose-mechanics/SOURCES.md), linking the page it was checked against:
+Every rule cites an ID listed in [SOURCES.md](plugin/skills/prose-mechanics/SOURCES.md), linking the page it was checked against:
 
 | Language | Main references |
 |---|---|
@@ -59,13 +59,17 @@ Rules the norms leave open (for example a comma before Italian "e", or "ma però
 - `references/guardrails.md`: integrity rules, applied before everything else.
 - `references/ai-patterns.md`: pass A.
 - `references/<lang>.md`: pass B, one file per language. Claude reads only the file it needs.
-- `scripts/check_mechanics.py`: regex checks that run without model tokens. URLs, code, placeholders (`{name}`, `%s`, `${x}`) and HTML tags are masked first. Each finding is `fix` (against the cited norm) or `review` (style signals, homophones, AI patterns, locale-dependent cases) and shows its source IDs. It also reports AI-vocabulary density per 1000 words.
+- `references/checks.md`: the mechanical and AI-pattern checks as a sourced checklist that Claude applies by reading. The plugin itself contains no code.
+
+The skill lives in `plugin/skills/prose-mechanics/`. Outside the plugin, for local use and CI:
+
+- `tools/check_mechanics.py`: the same checks as regexes, run without model tokens. URLs, code, placeholders (`{name}`, `%s`, `${x}`) and HTML tags are masked first. Each finding is `fix` (against the cited norm) or `review` (style signals, homophones, AI patterns, locale-dependent cases) and shows its source IDs. It also reports AI-vocabulary density per 1000 words.
 
 ```bash
-python3 skills/prose-mechanics/scripts/check_mechanics.py --lang fr listing.txt
-python3 skills/prose-mechanics/scripts/check_mechanics.py --lang fr --variant fr-CA listing.txt
-python3 skills/prose-mechanics/scripts/check_mechanics.py --lang it --no-ai ui_strings.txt
-python3 skills/prose-mechanics/scripts/check_mechanics.py --lang it --short store_listing.txt   # no dashes in short copy
+python3 tools/check_mechanics.py --lang fr listing.txt
+python3 tools/check_mechanics.py --lang fr --variant fr-CA listing.txt
+python3 tools/check_mechanics.py --lang it --no-ai ui_strings.txt
+python3 tools/check_mechanics.py --lang it --short store_listing.txt   # no dashes in short copy
 ```
 
 ## Design decisions
@@ -105,17 +109,17 @@ Each rule has at least one case that must fire and one correct text that must no
 
 ### Claude apps (claude.ai, desktop)
 
-Zip the `skills/prose-mechanics` folder and upload it as a custom skill.
+Zip the `plugin/skills/prose-mechanics` folder and upload it as a custom skill.
 
 ## Limits
 
-- Regexes cannot detect homophones, comma splices or most comma placement; the skill tells Claude to check those by reading.
+- Pattern checks cannot detect homophones, comma splices or most comma placement; the skill tells Claude to check those by reading.
 - Wikipedia's patterns are observations, not proof of AI authorship. The skill uses them to improve writing, not to detect it.
 - The current Romanian punctuation handbook (ÎOOP, 6th ed., 2024) is not freely online; the rules cite the 5th edition. The fr-FR reference (Imprimerie nationale) is not online either; the rules cite equivalent published fr-FR practice.
 
 ## Contributing
 
-Another Latin-script language is welcome: add `references/<code>.md` with a source for each rule, add the sources to `skills/prose-mechanics/SOURCES.md`, add its rules to `RULES` in the script, and add test cases.
+Another Latin-script language is welcome: add `references/<code>.md` with a source for each rule, add the sources to `plugin/skills/prose-mechanics/SOURCES.md`, add its rules to `references/checks.md` and to `RULES` in `tools/check_mechanics.py`, and add test cases.
 
 ---
 
@@ -142,7 +146,7 @@ Non inventa fatti, numeri, nomi o funzioni; non cambia il tempo verbale, la forz
 
 #### Come controlla
 
-Uno script legge il testo e segnala ogni errore come `fix` (contro una norma citata) o `review` (da valutare nel contesto). Omofoni, virgole e frasi giustapposte li controlla Claude leggendo. Ogni regola rimanda alla sua fonte in `skills/prose-mechanics/SOURCES.md`.
+Claude applica una lista di controlli con fonte (`references/checks.md`) e segnala ogni errore come `fix` (contro una norma citata) o `review` (da valutare nel contesto). Gli stessi controlli esistono come script in `tools/`, fuori dal plugin, per l'uso locale. Omofoni, virgole e frasi giustapposte li controlla Claude leggendo. Ogni regola rimanda alla sua fonte in `plugin/skills/prose-mechanics/SOURCES.md`.
 
 #### Crediti
 

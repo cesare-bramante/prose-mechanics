@@ -1,6 +1,6 @@
 ---
 name: prose-mechanics
-description: Final review of text in Italian, English, Spanish, French or Romanian. Removes AI-writing patterns without inventing facts, then fixes punctuation, accents, conjunctions, prepositions, homophones and typography against official norms (Crusca, RAE, Académie française/OQLF, DOOM3, EU and Chicago style guides), with a regex checker. Use on text to publish or send (store listings, web pages, emails, UI strings, documents), to audit a draft without rewriting, or to set an always-on punctuation line in Claude's instructions. Triggers include "correggi", "rivedi", "punteggiatura", "proofread", "fix punctuation", "corrige", "revisa", "corectează", "de-slop", "sounds like AI". Not for code, and not needed for ordinary chat replies.
+description: Final review of text in Italian, English, Spanish, French or Romanian. Removes AI-writing patterns without inventing facts, then fixes punctuation, accents, conjunctions, prepositions, homophones and typography against official norms (Crusca, RAE, Académie française/OQLF, DOOM3, EU and Chicago style guides), with a sourced checklist of mechanical checks. Use on text to publish or send (store listings, web pages, emails, UI strings, documents), to audit a draft without rewriting, or to set an always-on punctuation line in Claude's instructions. Triggers include "correggi", "rivedi", "punteggiatura", "proofread", "fix punctuation", "corrige", "revisa", "corectează", "de-slop", "sounds like AI". Not for code, and not needed for ordinary chat replies.
 ---
 
 # Prose mechanics (IT / EN / ES / FR / RO)
@@ -11,7 +11,7 @@ If the request does not say which use is wanted, show the block in `references/m
 | Use | What to do |
 |---|---|
 | 1. Fix everything (default) | Pass A + Pass B; return the text and "What changed" |
-| 2. Punctuation and grammar only | Pass B only, wording untouched; checker with `--no-ai` |
+| 2. Punctuation and grammar only | Pass B only, wording untouched; checks without the AI section |
 | 3. Analysis only | Pass A + B findings: quoted line + fix in a few words; no rewrite, no score, no guess about AI authorship [NS] |
 | 4. Set up preferences | Read `references/preferences.md` and stop there |
 
@@ -27,9 +27,9 @@ Rule tags like `[IT6]` point to `SOURCES.md` in this folder. Untagged rules are 
 1. Read the whole text. Note language and variant (it-IT, en-US / en-GB / EU, es-ES / es-MX, fr-FR / fr-CA, ro-RO), channel, reader and the voice traits to keep.
 2. Pass A: mark patterns strongest first, then rewrite each point naturally instead of patching phrases [HZ].
 3. Pass B: apply the language file and the common rules below.
-4. From this skill's folder run `python3 scripts/check_mechanics.py --lang <code> [--variant fr-CA] [--short] [--no-ai] <file>` (or stdin). `--short` = store, UI, social, email copy. Fix every `fix`; read every `review` in context. A finding inside a quotation or an example of the form itself is a mention: keep it. Without code execution, apply the same checks by reading and say the checker did not run.
+4. Apply `references/checks.md`: the common table, the table for the language, and the AI section (not in use 2). Short copy = store, UI, social, email. Fix every `fix`; read every `review` in context. A finding inside a quotation or an example of the form itself is a mention: keep it. If the user has `tools/check_mechanics.py` from the GitHub repository and code can run, run it as well (`--lang <code> [--variant fr-CA] [--short] [--no-ai]`) and say so.
 5. Manual pass: the homophones in the language file, comma splices, synonym cycling, the portability test.
-6. Check against the guardrails (nothing added or lost), then rerun the checker.
+6. Check against the guardrails (nothing added or lost), then run the checks again on the changed lines.
 7. Deliver per the use table, plus a to-verify list if needed and one closing line per language: `it: 0 fix · 2 review kept · AI words 3.1/1000`. For text inside a chat reply, apply the rules without the report.
 
 ## Never change

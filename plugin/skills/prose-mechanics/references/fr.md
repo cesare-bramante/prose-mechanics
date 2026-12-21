@@ -9,7 +9,7 @@
 | » | no-break space before [FR3] | no-break space before [FR1] |
 | % | no-break space before [FR1] | no-break space before [FR1] |
 - Use U+00A0 instead of U+202F if the target font or platform does not render the thin space [FR1].
-- The checker takes `--variant fr-CA` to switch to the OQLF column.
+- `checks.md` has an fr-CA column for spacing (OQLF); the optional script takes `--variant fr-CA`.
 
 ## Quotation marks
 - Guillemets « » are the French quotation marks [FR1] [FR3].

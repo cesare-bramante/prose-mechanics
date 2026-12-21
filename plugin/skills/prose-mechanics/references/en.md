@@ -11,7 +11,7 @@ English has no language academy. The references are the EU Commission's English 
 
 ## Commas
 - Comma before a coordinating conjunction joining two independent clauses (CMOS 6.22) [EN3]; no comma in a compound predicate (CMOS 6.23) [EN3].
-- Comma splice: two independent clauses joined by a comma alone. Fix with a conjunction, a semicolon or a full stop [EN2] [EN4]. In informal copy it can be acceptable [EN4]; the checker cannot detect it, so read for it.
+- Comma splice: two independent clauses joined by a comma alone. Fix with a conjunction, a semicolon or a full stop [EN2] [EN4]. In informal copy it can be acceptable [EN4]; the checks in `checks.md` cannot detect it, so read for it.
 - Restrictive appositives and clauses take no commas; non-restrictive ones do [EN1] (CMOS 6.27 for that / which) [EN3].
 - Adjectives in a series are separated by commas (dry, fruity wine), but not when they do not form a series (sweet red wine) [EN1].
 

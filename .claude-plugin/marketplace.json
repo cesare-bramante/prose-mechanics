@@ -1,14 +1,16 @@
 {
   "name": "prose-mechanics",
+  "description": "Writing-quality skills by Cesare Bramante",
   "owner": {
-    "name": "Cesare Bramante"
+    "name": "Cesare Bramante",
+    "url": "https://github.com/cesare-bramante"
   },
   "plugins": [
     {
       "name": "prose-mechanics",
-      "source": "./",
+      "source": "./plugin",
       "description": "AI-pattern removal plus punctuation, conjunctions, prepositions, homophones and typography for IT, EN, ES, FR and RO, checked against official norms.",
-      "version": "1.7.0"
+      "version": "1.8.0"
     }
   ]
 }

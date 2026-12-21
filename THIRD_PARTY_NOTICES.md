@@ -18,11 +18,11 @@ https://github.com/killclickie/happyinternet
 MIT License, Copyright (c) 2026 Caroline Cadwell, with the "Commons Clause" License Condition v1.0, which does not grant the right to sell the software or a product or service whose value derives substantially from it. prose-mechanics is distributed free of charge.
 
 ## Wikipedia
-"Wikipedia:Signs of AI writing" and its subpages, and "Aide:Identifier l'usage d'une IA générative" (French Wikipedia), are licensed CC BY-SA 4.0. Their patterns are paraphrased and linked in skills/prose-mechanics/SOURCES.md.
+"Wikipedia:Signs of AI writing" and its subpages, and "Aide:Identifier l'usage d'une IA générative" (French Wikipedia), are licensed CC BY-SA 4.0. Their patterns are paraphrased and linked in plugin/skills/prose-mechanics/SOURCES.md.
 
 ## Acknowledgements (not required by any licence)
 
-The rules were checked against public pages of these institutions and projects. Nothing is copied from them; each rule links its page in skills/prose-mechanics/SOURCES.md.
+The rules were checked against public pages of these institutions and projects. Nothing is copied from them; each rule links its page in plugin/skills/prose-mechanics/SOURCES.md.
 
 - **Italian:** Accademia della Crusca (Consulenza linguistica); Istituto della Enciclopedia Italiana Treccani; Publications Office of the European Union, Interinstitutional Style Guide.
 - **Spanish:** Real Academia Española and Asociación de Academias de la Lengua Española (*Diccionario panhispánico de dudas*, *Ortografía*, *Libro de estilo de la lengua española*, *Diccionario de la lengua española*).

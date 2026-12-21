@@ -1,9 +1,10 @@
 {
   "name": "prose-mechanics",
-  "description": "Final pass for Latin-script text in Italian, English, Spanish, French and Romanian: removes AI-writing patterns and fixes punctuation, conjunctions, prepositions, homophones and typography against official norms, with a sourced regex checker and tests.",
-  "version": "1.7.0",
+  "description": "Final pass for Latin-script text in Italian, English, Spanish, French and Romanian: removes AI-writing patterns and fixes punctuation, conjunctions, prepositions, homophones and typography against official norms, with a sourced checklist of mechanical checks.",
+  "version": "1.8.0",
   "author": {
-    "name": "Cesare Bramante"
+    "name": "Cesare Bramante",
+    "url": "https://github.com/cesare-bramante"
   },
   "homepage": "https://github.com/cesare-bramante/prose-mechanics",
   "repository": "https://github.com/cesare-bramante/prose-mechanics",

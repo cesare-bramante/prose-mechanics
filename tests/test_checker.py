@@ -7,7 +7,7 @@ import pathlib
 import sys
 import unittest
 
-sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[1] / "skills" / "prose-mechanics" / "scripts"))
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[1] / "tools"))
 import check_mechanics as cm  # noqa: E402
 
 NNB, NB = " ", " "

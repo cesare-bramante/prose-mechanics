@@ -5,7 +5,7 @@ Give the user the line for each language they write in, inside a code block so i
 - that it applies only to chats started after the change;
 - that it reduces errors but is not a check: for text that must be right, ask for use 1, 2 or 3.
 
-Each line is checked with `scripts/check_mechanics.py` in its own language with `--short`: 0 findings. Re-run the check after editing a line.
+Each line passes the checks in `checks.md` for its language as short copy: 0 findings. Check again after editing a line.
 
 ## Italiano
 
