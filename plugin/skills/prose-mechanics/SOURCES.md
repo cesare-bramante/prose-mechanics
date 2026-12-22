@@ -23,12 +23,12 @@ Every rule in `skills/prose-mechanics/references/` cites one or more of the IDs 
 | IT16 | Treccani, *Enciclopedia dell'Italiano*, "Articolo [prontuario]" — https://www.treccani.it/enciclopedia/articolo-prontuario_(Enciclopedia-dell'Italiano)/ | plural articles not elided; lo / il pneumatico |
 | IT18 | Treccani, *Enciclopedia dell'Italiano*, "Fonetica sintattica" — https://www.treccani.it/enciclopedia/fonetica-sintattica_(Enciclopedia-dell'Italiano)/ | elision of articles and articulated prepositions; da never elided |
 | IT19 | Treccani, *La grammatica italiana*, "Di [preposizione]" — https://www.treccani.it/enciclopedia/di-preposizione_(La-grammatica-italiana)/ | d' before i- |
-| IT20 | Treccani, *Domande e risposte*, "È corretto scrivere coi normanni?" — https://www.treccani.it/magazine/lingua_italiana/domande_e_risposte/grammatica/grammatica_220.html | fused forms only for a, da, di, in, su; per analytic |
+| IT20 | Treccani, *Domande e risposte*, "È corretto scrivere coi normanni?" — https://www.treccani.it/magazine/lingua_italiana/domande_e_risposte/grammatica/grammatica_220.html | simple prepositions with an article: which ones fuse, which stay separate |
 | IT21 | Treccani, *Vocabolario*, "preposizione" — https://www.treccani.it/vocabolario/preposizione/ | con / per forms: col, coi; pel, pei archaic |
 | IT22 | Treccani, *Enciclopedia dell'Italiano*, "Preposizioni [prontuario]" — https://www.treccani.it/enciclopedia/preposizioni-prontuario_(Enciclopedia-dell'Italiano)/ | articulated prepositions elide only in the singular |
 | IT23 | Treccani, *La grammatica italiana*, "Determinativi, articoli" — https://www.treccani.it/enciclopedia/articoli-determinativi_(La-grammatica-italiana)/ | lo / gli contexts |
 | IT24 | Treccani, *Domande e risposte*, "Qual è… è un troncamento" — https://www.treccani.it/magazine/lingua_italiana/domande_e_risposte/grammatica/grammatica_987.html | apocope marked by apostrophe only after a vowel |
-| IT25 | Treccani, *Enciclopedia dell'Italiano*, "Accento grafico" — https://www.treccani.it/enciclopedia/accento-grafico_(Enciclopedia-dell'Italiano)/ | acute vs grave, no -ó, né / ne, wrongly accented qua, qui, su, sto, fu; fa', va', da', di', sta' |
+| IT25 | Treccani, *Enciclopedia dell'Italiano*, "Accento grafico" — https://www.treccani.it/enciclopedia/accento-grafico_(Enciclopedia-dell'Italiano)/ | acute vs grave, no -ó, né / ne, monosyllables written without an accent, imperatives with an apostrophe |
 | IT26 | Treccani, *Magazine*, "L'apostrofo" — https://www.treccani.it/magazine/lingua_italiana/articoli/scritto_e_parlato/punteggiatura12.html | gli allievi not gl'allievi; da Assisi not d'Assisi |
 | EU-IT | EU Publications Office, *Manuale interistituzionale di convenzioni redazionali*, 10.3.1 Numeri arabi — https://style-guide.europa.eu/it/content/-/isg/topic?identifier=10.3.1-arabic-numerals | when to write numbers in digits |
 
