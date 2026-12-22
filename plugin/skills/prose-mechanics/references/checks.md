@@ -27,7 +27,7 @@ Before checking, set aside what must not be touched: URLs, emails, inline code, 
 | acute-a-i-u | review | a word ending in á, í, ú → à, ì, ù (some publishers allow í, ú; foreign words are fine) | IT25 |
 | caps-apostrophe | fix | a capitalised word ending in an apostrophe (CITTA') → CITTÀ; PO', DA', FA', STA', VA', DI' are fine | IT8 IT25 |
 | grave-e | fix | é, cioé, caffé, té, piè as words → è, cioè, caffè, tè | IT25 |
-| wrong-accent | fix | quà, quì, sù, stò, fù, fà, stà, và → the same word without the accent; the imperatives take an apostrophe (fa', sta', va') | IT25 |
+| wrong-accent | fix | quà, quì, sù, stò, fù, fà, stà, và → qua, qui, su, sto, fu; imperatives fa', sta', va' | IT25 |
 | missing-accent | fix | perche, poiche, affinche, benche, giacche, finche, nonche, anziche, piu, puo, gia, citta, universita, liberta, virtu, lunedi … venerdi → accented form | IT3 |
 | ne-correlative | review | ne … ne meaning neither … nor → né … né | IT25 |
 | ne-se-accent | fix | nè, sè → né, sé | IT2 IT3 |
