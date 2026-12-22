@@ -96,12 +96,12 @@ Note: ÎOOP ed. VI (2024) is the current edition but is not freely online; RO3�
 | ID | Source | Supports |
 |---|---|---|
 | EN1 | European Commission DGT, *English Style Guide* (21 November 2025; apostrophes 2.39–2.44) — https://knowledge-centre-translation-interpretation.ec.europa.eu/sites/default/files/ckeditor5-files/styleguide_english_dgt_en.pdf | British spelling, -ise, single curly quotes, subordinate comma, appositives, adjective series, ellipsis |
-| EN2 | *Chicago Manual of Style*, Q&A on comma splices — https://www.chicagomanualofstyle.org/qanda/data/faq/topics/Commas/faq0094.html | comma splice fixes |
+| EN2 | *Chicago Manual of Style*, questions and answers on comma splices — https://www.chicagomanualofstyle.org/qanda/data/faq/topics/Commas/faq0094.html | comma splice fixes |
 | EN3 | *Chicago Manual of Style*, 17th ed., ch. 6 contents (6.19, 6.22, 6.23, 6.27) — https://www.chicagomanualofstyle.org/book/ed17/part2/ch06/toc.html | serial comma, independent clauses, that/which |
 | EN4 | Merriam-Webster, "Comma splices" — https://www.merriam-webster.com/grammar/maybe-you-like-comma-splices-maybe-you-dont | comma splice formal vs informal |
 | EN5 | European Parliament DG EXPO, *Style Guide for writing in English* (2023), based on the EU Interinstitutional Style Guide — EU Funding and Tenders portal, tender 25858c00-4c67-423b-9bc7-5845dab39df0, Annex VIII (PolDep style guide, PDF) | no serial comma by default in EU English |
-| EN6 | *Chicago Manual of Style* Q&A citing CMOS 5.78 — https://www.chicagomanualofstyle.org/qanda/data/faq/topics/Usage/faq0068.html | a / an by sound |
-| EN7 | *Chicago Manual of Style* Q&A citing CMOS 10.10 — https://www.chicagomanualofstyle.org/qanda/data/faq/topics/Usage.html?page=25 | a / an before abbreviations as read aloud |
+| EN6 | *Chicago Manual of Style* questions and answers citing CMOS 5.78 — https://www.chicagomanualofstyle.org/qanda/data/faq/topics/Usage/faq0068.html | a / an by sound |
+| EN7 | *Chicago Manual of Style* questions and answers citing CMOS 10.10 — https://www.chicagomanualofstyle.org/qanda/data/faq/topics/Usage.html?page=25 | a / an before abbreviations as read aloud |
 | EN8 | Merriam-Webster, "an" usage guide — https://www.merriam-webster.com/dictionary/an | a / an before consonant and vowel sounds |
 
 ## Locale data and AI patterns

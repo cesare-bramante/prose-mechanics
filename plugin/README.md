@@ -18,7 +18,7 @@ Four uses: fix everything; punctuation and grammar only; analysis only; a ready-
 
 ## What it runs and sends
 
-Nothing. The plugin is plain text: instructions and reference documents that Claude reads. It runs nothing and sends nothing anywhere. The checks are applied by Claude from a sourced checklist. An optional regex checker with tests is kept in the GitHub repository, outside the plugin. See the [privacy policy](PRIVACY.md).
+Nothing. The plugin is plain text: instructions and reference documents that Claude reads. It runs nothing and sends nothing anywhere. The checks are applied by Claude from a sourced checklist. An optional regex checker with tests is kept in the GitHub repository, outside the plugin. Privacy policy: https://github.com/cesare-bramante/prose-mechanics/blob/main/PRIVACY.md
 
 ## License
 

@@ -10,8 +10,8 @@ Before checking, set aside what must not be touched: URLs, emails, inline code, 
 |---|---|---|---|
 | double-space | fix | two or more spaces between words | |
 | ellipsis | fix | four or more dots in a row: use exactly three or `…` | IT1 EN1 |
-| space-before-punct | fix | a space before `, . ; : ! ?` (not in French) | IT1 ES13 RO1 |
-| dash-density | review | em dash `—`, spaced en dash ` – ` or ` -- `: short copy (store, UI, social, email) none; long text at most 1–2. Not in Spanish (raya) | AI3 HZ NS |
+| space-before-punct | fix | a space before a comma, full stop, semicolon, colon, exclamation mark or question mark (not in French) | IT1 ES13 RO1 |
+| dash-density | review | em dash, spaced en dash or double hyphen: short copy (store, UI, social, email) none; long text at most 1–2. Not in Spanish (raya) | AI3 HZ NS |
 
 ## Italian (it)
 
@@ -80,11 +80,11 @@ Spacing, by variant (no-break space or narrow no-break space):
 
 | ID | Sev. | fr-FR | fr-CA (OQLF) | Tags |
 |---|---|---|---|---|
-| nbsp-before / space-before | fix | no-break (thin) space before `; ! ?` and `»` | no space before `; ! ?` (a thin space is allowed) | FR3 FR1 FR2 |
-| nbsp-colon | fix | no-break space before `:` (not between digits) | same | FR3 FR1 FR2 |
-| nbsp-after | fix | no-break space after `«` | same | FR3 FR1 |
-| nbsp-guillemet | fix | (covered above) | no-break space before `»` | FR1 |
-| nbsp-percent | fix | no-break space before `%` | same | FR1 |
+| nbsp-before / space-before | fix | no-break (thin) space before a semicolon, exclamation mark, question mark and closing guillemet | no space before a semicolon, exclamation mark or question mark (a thin space is allowed) | FR3 FR1 FR2 |
+| nbsp-colon | fix | no-break space before a colon (not between digits) | same | FR3 FR1 FR2 |
+| nbsp-after | fix | no-break space after an opening guillemet | same | FR3 FR1 |
+| nbsp-guillemet | fix | (covered above) | no-break space before a closing guillemet | FR1 |
+| nbsp-percent | fix | no-break space before the percent sign | same | FR1 |
 
 ## Romanian (ro)
 
@@ -112,5 +112,5 @@ All **review**, case-insensitive. Numbers refer to `ai-patterns.md`.
 - **ai-copula (21)**: serves as, stands as, functions as, boasts a · funge da, si configura come, si pone come, vanta un · funge como, se erige como, se posiciona como · fait office de, se positionne comme, s'impose comme · servește drept, se constituie în, se impune ca.
 - **ai-knowledge-limit (29)**: as of my last update, not widely documented, based on available information · in base alle informazioni disponibili, non è documentato · según la información disponible · selon les informations disponibles · pe baza informațiilor disponibile.
 - **ai-chat**: certainly!, of course!, great question!, you're absolutely right, I hope this helps, let me know, would you like, here is a · certo!, ottima domanda, spero sia utile, fammi sapere · ¡claro!, ¡excelente pregunta, espero que te sirva · bien sûr !, excellente question · sigur!, întrebare excelentă, sper că te ajută.
-- **unicode-styled-letters (fix)**: mathematical bold or italic letters (𝐛𝐨𝐥𝐝, 𝘪𝘵𝘢𝘭𝘪𝘤): screen readers and search cannot read them; use plain text.
+- **unicode-styled-letters (fix)**: bold- or italic-looking letters made with mathematical symbols instead of formatting: screen readers and search cannot read them; use plain text.
 - **Format**: list items opening with a bold label and colon; emoji at the start of a heading or list item; markdown `**bold**` left in plain text; generic headings (Conclusion, Overview, Key takeaways, Next steps, Panoramica, Prossimi passi, Introduzione…); word. by. word. emphasis.
